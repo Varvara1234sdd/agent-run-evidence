@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "bundle_id": "demo-valid-in-progress-001",
+  "generated_at": "2026-01-15T11:05:00Z",
+  "runs": [
+    {
+      "task_id": "task-201",
+      "run_id": "run-201-a",
+      "state": "queued",
+      "created_at": "2026-01-15T11:00:00Z",
+      "updated_at": "2026-01-15T11:00:05Z"
+    },
+    {
+      "task_id": "task-202",
+      "run_id": "run-202-a",
+      "state": "running",
+      "created_at": "2026-01-15T11:00:00Z",
+      "started_at": "2026-01-15T11:00:20Z",
+      "updated_at": "2026-01-15T11:04:50Z",
+      "liveness": {
+        "process_alive": true,
+        "last_heartbeat_at": "2026-01-15T11:04:45Z",
+        "exit_code": null
+      }
+    },
+    {
+      "task_id": "task-203",
+      "run_id": "run-203-a",
+      "state": "blocked",
+      "blocked_reason": "Awaiting synthetic fixture input.",
+      "created_at": "2026-01-15T11:00:00Z",
+      "started_at": "2026-01-15T11:01:00Z",
+      "updated_at": "2026-01-15T11:02:00Z"
+    },
+    {
+      "task_id": "task-204",
+      "run_id": "run-204-a",
+      "state": "review",
+      "summary": "Draft output ready for human review.",
+      "created_at": "2026-01-15T11:00:00Z",
+      "started_at": "2026-01-15T11:00:10Z",
+      "updated_at": "2026-01-15T11:04:00Z"
+    }
+  ]
+}

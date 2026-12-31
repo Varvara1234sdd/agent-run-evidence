@@ -1,0 +1,20 @@
+{
+  "schema_version": "1.0",
+  "bundle_id": "demo-invalid-fake-green-001",
+  "generated_at": "2026-01-15T12:10:00Z",
+  "runs": [
+    {
+      "task_id": "task-301",
+      "run_id": "run-301-a",
+      "state": "running",
+      "outcome": "succeeded",
+      "created_at": "2026-01-15T12:00:00Z",
+      "started_at": "2026-01-15T12:00:10Z",
+      "updated_at": "2026-01-15T12:05:00Z",
+      "liveness": {
+        "process_alive": true,
+        "last_heartbeat_at": "2026-01-15T12:04:55Z"
+      }
+    }
+  ]
+}

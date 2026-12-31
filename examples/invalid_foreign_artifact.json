@@ -1,0 +1,28 @@
+{
+  "schema_version": "1.0",
+  "bundle_id": "demo-invalid-foreign-artifact-001",
+  "generated_at": "2026-01-15T14:10:00Z",
+  "runs": [
+    {
+      "task_id": "task-501",
+      "run_id": "run-501-a",
+      "state": "completed",
+      "outcome": "succeeded",
+      "summary": "Claimed completion with evidence belonging to another task.",
+      "created_at": "2026-01-15T14:00:00Z",
+      "started_at": "2026-01-15T14:00:10Z",
+      "completed_at": "2026-01-15T14:05:00Z",
+      "updated_at": "2026-01-15T14:05:05Z",
+      "evidence": [
+        {
+          "evidence_id": "ev-501-foreign",
+          "kind": "artifact",
+          "task_id": "task-999",
+          "run_id": "run-999-z",
+          "label": "Artifact from unrelated task",
+          "created_at": "2026-01-15T14:04:00Z"
+        }
+      ]
+    }
+  ]
+}
